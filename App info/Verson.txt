@@ -1,0 +1,5 @@
+Stage: pre-alpha
+Massive updates: 0
+Minor updates: 1
+Bug fixes: 0
+Full verson name: Pre-alpha 0.1.0
